@@ -1,0 +1,22 @@
+.card {
+    display: flex;
+    gap: 12px;
+    padding: 12px;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    align-items: center;
+}
+.avatar {
+    width: 56px;
+    height: 56px;
+    border-radius: 8px;
+    object-fit: cover;
+}
+.info {
+    flex: 1;
+}
+.links {
+    display: flex;
+    gap: 8px;
+    margin-top: 6px;
+}

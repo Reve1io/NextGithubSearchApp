@@ -1,0 +1,43 @@
+.searchForm {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    margin-bottom: 16px;
+}
+.input {
+    flex: 1;
+    padding: 8px 10px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+}
+.buttons {
+    display: flex;
+    gap: 8px;
+}
+.button {
+    padding: 8px 12px;
+    border-radius: 6px;
+    border: 1px solid #444;
+    background: white;
+    cursor: pointer;
+}
+.buttonSecondary {
+    padding: 8px 12px;
+    border-radius: 6px;
+    border: 1px solid #aaa;
+    background: white;
+    cursor: pointer;
+}
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 12px;
+}
+.empty {
+    padding: 12px;
+    color: #666;
+}
+.error {
+    padding: 12px;
+    color: #900;
+}
